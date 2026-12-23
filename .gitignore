@@ -1,0 +1,9 @@
+*.jar
+*.class
+/.gradle/
+/build/
+.DS_Store
+Thumbs.db
+*.apk
+*.aab
+local.properties
